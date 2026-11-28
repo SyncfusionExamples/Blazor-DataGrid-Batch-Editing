@@ -1,48 +1,60 @@
-# Blazor DataGrid — Batch Editing
-
-This sample shows that how to enable the batch edit mode in [Blazor DataGrid](https://www.syncfusion.com/blazor-components/blazor-datagrid) component.
+# Blazor DataGrid Batch Editing
 
 ## Overview
 
-- **Batch editing with toolbar actions**: Add, Delete, Update, Cancel
-- **Column editors**: text, numeric, date picker, and dropdown
-- **Validation**: Validation for required fields and primary keys
-- **Paging**: Paging enabled for larger datasets
+This sample demonstrates how to enable and use batch editing in the Syncfusion Blazor DataGrid (`SfGrid`). Batch editing allows users to modify multiple cells across different rows without immediately committing each change. All pending modifications can be reviewed and saved together, making data entry scenarios faster and reducing the number of individual update operations performed by the grid.
+
+The sample uses a local `OrderDetails` data source and renders the grid through a Razor page within a Blazor Server application.
+
+## Key Features
+
+- Uses the Syncfusion Blazor DataGrid (`SfGrid`) component to display tabular order data.
+- Configures grid editing through the `GridEditSettings` configuration.
+- Enables batch update behavior by setting the grid edit mode to `EditMode.Batch`.
+- Allows editing multiple cells and rows before committing changes.
+- Uses a local `OrderDetails` model as the grid data source.
+- Demonstrates client-side batch modification workflow where changes are accumulated and saved together instead of being applied immediately after each edit.
+- Displays editable order records generated from the sample data source in the `Data` folder.
 
 ## Prerequisites
 
-- [.NET SDK 9.0](https://dotnet.microsoft.com/en-us/download/dotnet/9.0) or later
-- [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or later
-- [Visual Studio Code](https://code.visualstudio.com/)
+* Visual Studio 2022 or Visual Studio Code
 
-## Getting Started
+## How to Run the Project
 
-### Clone the repository
+**Visual Studio 2022**
 
-```bash
-git clone https://github.com/SyncfusionExamples/Blazor-DataGrid-Batch-Editing.git
-cd Blazor-DataGrid-Batch-Editing
-```
+1. Clone or download this repository.
+2. Open `BatchEditingSample.sln` using Visual Studio 2022.
+3. Restore NuGet packages for the project.
+4. Build the solution.
+5. Run the application.
+6. Navigate to the default page to view the Syncfusion Blazor DataGrid batch editing sample.
+7. Edit multiple cells across different rows and save the pending changes through the grid's batch editing workflow.
 
-### Run with Visual Studio
+**Visual Studio Code**
 
-1. Open the solution file using Visual Studio 2022 or later.
-2. Restore the NuGet packages by rebuilding the solution.
-3. Build the project to ensure there are no compilation errors.
-4. Run the project.
-
-### Run with .NET CLI
+1. Open the repository folder in Visual Studio Code.
+2. Open the integrated terminal.
+3. Navigate to the project directory.
 
 ```bash
-# Restore dependencies
 dotnet restore
-
-# Run the project
 dotnet run
 ```
 
-## References
+## Project Structure
 
-**Documentation**: https://blazor.syncfusion.com/documentation/datagrid/batch-editing
+- `Pages/Index.razor` — hosts the Syncfusion `SfGrid` implementation, column definitions, data binding configuration, and batch editing settings.
 
-**Online example**: https://blazor.syncfusion.com/demos/datagrid/batch-editing?theme=bootstrap5
+- `Data/OrderDetails.cs` — contains the `OrderDetails` model and sample records used as the grid data source.
+
+## Support and Feedback
+
+- For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
+- To report an issue specific to this sample, open a GitHub issue in this repository.
+- For feature documentation, see the Syncfusion Blazor DataGrid batch editing documentation: https://help.syncfusion.com/grid-sdk/blazor/data-grid/batch-editing
+
+## License
+
+This is a Syncfusion sample project provided to demonstrate product usage. Review the [Syncfusion license terms](https://www.syncfusion.com/sales/pricing?category=ui-components) before using Syncfusion components in your own applications.
