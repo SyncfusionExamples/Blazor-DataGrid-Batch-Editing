@@ -29,14 +29,19 @@ This sample demonstrates how to enable and use batch editing in the [Blazor Data
 
 **Visual Studio Code**:
 
-* Checkout this project to a location in your disk.
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `BatchEditingSample.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd Blazor-DataGrid-Batch-Editing
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
